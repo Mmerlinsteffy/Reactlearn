@@ -1,0 +1,12 @@
+.navhead{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.info{
+    display: flex;
+    justify-content: space-between;
+    gap:20px;
+    margin-right: 4px;
+    padding: 4px;
+}

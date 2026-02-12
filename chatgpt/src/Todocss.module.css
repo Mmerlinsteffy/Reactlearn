@@ -1,0 +1,31 @@
+.maindiv {
+  border: 1px solid black;
+  width: 400px;
+  padding: 20px;
+  margin-left: 500px;
+  background-color: hotpink;
+  margin-top: 10px;
+  border-radius: 9px;
+}
+
+.inputbox {
+  margin-top: 10px;
+  width: 250px;
+  height: 30px;
+  margin-bottom: 7px;
+}
+.newdiv{
+    border: 1px solid ;
+    margin-top: 8px;
+    padding: 5px;
+    background-color:pink;
+    color:black;
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:5px;
+    border-radius: 8px;
+}
+.delbtn{
+  background-color: brown;
+  width: 100px;
+}
